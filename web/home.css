@@ -746,7 +746,9 @@ body.rtl { font-family: 'Inter', 'Noto Sans Arabic', 'SamsungOne', 'Segoe UI', T
 /* MARK: - Own photo of the day (walls.js), and a light build for a slow TV: nothing animates or blurs, and the
    see-through full-screen layers behind the home screen aren't drawn. */
 #wall { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: #14100C center / cover no-repeat; }
-#sky .grad, #sky canvas, #sky .veil { display: none; }
+#wall { display: none; }
+.night #wall { display: block; }
+.night #sky .grad, #sky canvas, #sky .veil { display: none; }
 *, *::before, *::after { -webkit-transition: none !important; transition: none !important; -webkit-animation: none !important; animation: none !important; text-shadow: none !important; }
 .round, .night .round, .tile, .night .tile, #platter, .night #platter, .key, .night .key { box-shadow: none; }
 .tile.focus, .night .tile.focus { box-shadow: 0 0 0 4px #C9A66B; }

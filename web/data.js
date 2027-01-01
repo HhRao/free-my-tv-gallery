@@ -69,7 +69,8 @@ var Prefs = (function () {
     version: 0,
     language: function () { return pick('language', CONFIG.language || 'auto'); },
     temperature: function () { return pick('temperature', CONFIG.temperature || 'auto'); },
-    theme: function () { return pick('theme', CONFIG.theme || 'auto'); },
+    /** This fork's look is the dark one; the light theme, when picked, is plain paper without the photo. */
+    theme: function () { return pick('theme', CONFIG.theme || 'dark'); },
     /** The Schedule theme's two times, in minutes since midnight (the end may be the earlier one: dark across midnight). */
     darkFrom: function () { return minuteOfDay(pick('darkFrom', 1140), 1140); },
     darkUntil: function () { return minuteOfDay(pick('darkUntil', 390), 390); },

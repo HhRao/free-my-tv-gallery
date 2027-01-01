@@ -1,9 +1,19 @@
-> **This is a fork** of [Free My TV](https://github.com/simbasjungles/free-my-tv) with a gallery look for LG and Samsung TVs:
-> a big serif clock over one of your own photos a day, in warm dark colours, and no animations, shadows or blending, for slower TVs.
-> To use it: `pip install pillow`, `python3 tools/daily_photos.py <your photo folder>`, then build and install as below.
-> Want a full-width picture on a Samsung app tile? Put `tile-hotstar.png`, `tile-prime.png` or `tile-youtube.png` (448 x 252) in
-> `web/icons`; without them the tile shows the app's logo or name. JioHotstar no longer shows Tizen's pinwheel.
-> In use on a 2024 QA43LS03D (The Frame). Your photos, tile pictures and `config.properties` stay out of git. Type: [Cormorant Garamond](https://github.com/CatharsisFonts/Cormorant) (SIL OFL 1.1).
+> **Free My TV, gallery look.** A fork of [Free My TV](https://github.com/simbasjungles/free-my-tv) for Samsung and LG TVs: a big
+> serif clock over one of your own photos a day, in warm dark colours, with no animations, shadows or blending, for slower TVs.
+>
+> ![The home screen: a large clock over a photo of a dome, and a row of apps](gallery/home.png)
+>
+> - **Just install it (Samsung, 2023 and newer):** follow [Samsung TVs](#samsung-tvs-tizen) below, and type `HhRao/free-my-tv-gallery` in TizenBrew
+>   Installer instead of the original's name. This gives you the clock on a plain dark background. It takes the original's place on the TV.
+>   If the TV refuses it, delete the original first.
+> - **With your own photos:** `pip install pillow`, then `python3 tools/daily_photos.py <your photo folder>`, which leaves out small, portrait,
+>   blurred and repeated ones, then `python3 tizen/build.py`. In TizenBrew Installer, pick *Select file to install*. That button also erases the
+>   certificate the installer saved, so first copy `~/share/tizenbrewInstallerConfig.json` somewhere safe and put it back after each install.
+> - **JioHotstar** shows its name instead of Tizen's pinwheel. For a picture of your own on a Samsung tile, put `tile-hotstar.png`,
+>   `tile-prime.png` or `tile-youtube.png` (448 x 252) in `web/icons`.
+>
+> In use on a 2024 Frame (QA43LS03D); not tried on an LG. Your photos, tile pictures and `config.properties` stay out of git.
+> Type: [Cormorant Garamond](https://github.com/CatharsisFonts/Cormorant) (SIL OFL 1.1). Everything below is the original project's README.
 
 <div align="center">
 

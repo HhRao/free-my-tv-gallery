@@ -22,12 +22,12 @@ html, body {
   width: 100%;
   height: 100%;
   overflow: hidden;
-  background: #F5F5F7;
+  background: #F6F0E6;
 }
 
 body {
   font-family: 'Inter', 'LG Smart UI', 'Helvetica Neue', Arial, sans-serif;
-  color: #1D1D1F;
+  color: #2B241D;
   -webkit-font-smoothing: antialiased;
   cursor: default;
 }
@@ -58,17 +58,17 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 /* MARK: - Background: the focused pick's photo, very blurred and almost white (almost black at night). */
 
-#sky { background: #EBEBEF; }
+#sky { background: #EEE6D9; }
 #sky .grad { position: absolute; left: 0; top: 0; width: 100%; height: 100%; -webkit-transition: opacity 2s; transition: opacity 2s; }
-#sky .day { background: -webkit-linear-gradient(top, #F5F5F7, #E2E2E7); background: linear-gradient(#F5F5F7, #E2E2E7); }
-#sky .night { background: -webkit-linear-gradient(top, #1C1C1E, #0B0B0D); background: linear-gradient(#1C1C1E, #0B0B0D); opacity: 0; }
+#sky .day { background: -webkit-linear-gradient(top, #F6F0E6, #E4DACA); background: linear-gradient(#F6F0E6, #E4DACA); }
+#sky .night { background: -webkit-linear-gradient(top, #2A231C, #14100C); background: linear-gradient(#2A231C, #14100C); opacity: 0; }
 #sky canvas { position: absolute; left: -4%; top: -4%; width: 108%; height: 108%; opacity: 0; -webkit-transition: opacity 0.8s; transition: opacity 0.8s; }
 #sky canvas.on { opacity: 1; }
-#sky .veil { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background: rgba(245, 245, 247, 0.74); -webkit-transition: background-color 2s; transition: background-color 2s; }
+#sky .veil { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background: rgba(246, 240, 230, 0.74); -webkit-transition: background-color 2s; transition: background-color 2s; }
 #sky .lift { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background: #FFF; opacity: 0; -webkit-transition: opacity 0.45s, background-color 2s; transition: opacity 0.45s, background-color 2s; }
 .night #sky .day { opacity: 0; }
 .night #sky .night { opacity: 1; }
-.night #sky .veil { background: rgba(11, 11, 13, 0.78); }
+.night #sky .veil { background: rgba(20, 16, 12, 0.78); }
 .night #sky .lift { background: #000; }
 .drawer-open #sky .lift { opacity: 0.32; }
 .night.drawer-open #sky .lift { opacity: 0.42; }
@@ -106,7 +106,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   letter-spacing: 0.004em;
   line-height: 1;
   white-space: nowrap;
-  color: #1D1D1F;
+  color: #2B241D;
   -webkit-transition: color 2s;
   transition: color 2s;
 }
@@ -122,21 +122,21 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   font-size: 30px;
   font-weight: 500;
   line-height: 68px;
-  color: #6E6E73;
+  color: #766A5C;
   -webkit-transition: -webkit-transform 0.2s cubic-bezier(0.2, 0.9, 0.3, 1.2), background-color 0.17s, box-shadow 0.2s, color 0.17s;
   transition: transform 0.2s cubic-bezier(0.2, 0.9, 0.3, 1.2), background-color 0.17s, box-shadow 0.2s, color 0.17s;
 }
-.tab.on { font-weight: 600; color: #1D1D1F; }
+.tab.on { font-weight: 600; color: #2B241D; }
 .tab.focus {
   background: #FFF;
-  color: #1D1D1F;
+  color: #2B241D;
   -webkit-transform: scale(1.05);
   transform: scale(1.05);
   box-shadow: 0 8px 26px rgba(0, 0, 0, 0.22);
 }
-.night #title, .night .tab.on { color: #F5F5F7; }
-.night .tab { color: rgba(245, 245, 247, 0.62); }
-.night .tab.focus { color: #1D1D1F; box-shadow: 0 8px 26px rgba(0, 0, 0, 0.4); }
+.night #title, .night .tab.on { color: #F6F0E6; }
+.night .tab { color: rgba(246, 240, 230, 0.62); }
+.night .tab.focus { color: #2B241D; box-shadow: 0 8px 26px rgba(0, 0, 0, 0.4); }
 
 /* Crypto quotes at the right end of the tab row: a quiet detail. */
 #quotes {
@@ -146,7 +146,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   height: 28px;
   font-size: 21px;
   line-height: 28px;
-  color: #8E8E93;
+  color: #948777;
   white-space: nowrap;
   -webkit-transition: opacity 0.17s;
   transition: opacity 0.17s;
@@ -154,10 +154,10 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   font-feature-settings: 'tnum';
 }
 #quotes .q { display: inline-block; margin-left: 24px; }
-#quotes svg { width: 15px; height: 15px; vertical-align: -1px; margin-right: 6px; fill: rgba(142, 142, 147, 0.7); }
+#quotes svg { width: 15px; height: 15px; vertical-align: -1px; margin-right: 6px; fill: rgba(148, 135, 119, 0.7); }
 #quotes.hide { opacity: 0; }
-.night #quotes { color: rgba(245, 245, 247, 0.62); }
-.night #quotes svg { fill: rgba(245, 245, 247, 0.55); }
+.night #quotes { color: rgba(246, 240, 230, 0.62); }
+.night #quotes svg { fill: rgba(246, 240, 230, 0.55); }
 
 /* Live TV, HDMI Inputs and Settings: glass circles; the focused one turns white, with its name below. */
 .round {
@@ -169,7 +169,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   background: -webkit-linear-gradient(top, rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.5));
   background: linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.5));
   box-shadow: 0 6px 26px rgba(0, 0, 0, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.9), inset 0 0 0 1px rgba(255, 255, 255, 0.5);
-  color: #1D1D1F;
+  color: #2B241D;
   -webkit-transition: -webkit-transform 0.2s cubic-bezier(0.2, 0.9, 0.3, 1.2), box-shadow 0.2s, background-color 0.17s;
   transition: transform 0.2s cubic-bezier(0.2, 0.9, 0.3, 1.2), box-shadow 0.2s, background-color 0.17s;
 }
@@ -192,12 +192,12 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .round.last .tip { left: auto; right: -10px; margin-left: 0; text-align: right; }
 .round.focus .tip { opacity: 1; }
 .night .round {
-  background: -webkit-linear-gradient(top, rgba(40, 40, 44, 0.8), rgba(17, 17, 19, 0.62));
-  background: linear-gradient(rgba(40, 40, 44, 0.8), rgba(17, 17, 19, 0.62));
+  background: -webkit-linear-gradient(top, rgba(58, 49, 40, 0.8), rgba(28, 23, 18, 0.62));
+  background: linear-gradient(rgba(58, 49, 40, 0.8), rgba(28, 23, 18, 0.62));
   box-shadow: 0 6px 26px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
   color: rgba(255, 255, 255, 0.92);
 }
-.night .round.focus { background: #FFF; color: #1D1D1F; }
+.night .round.focus { background: #FFF; color: #2B241D; }
 
 /* Home Settings > Small clock: the time at the end of the buttons' row, centred on them, while the picks show. */
 #smallclock {
@@ -209,7 +209,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   font-weight: 500;
   line-height: 36px;
   white-space: nowrap;
-  color: rgba(29, 29, 31, 0.85);
+  color: rgba(43, 36, 29, 0.85);
   -webkit-font-feature-settings: 'tnum';
   font-feature-settings: 'tnum';
   -webkit-transition: color 2s;
@@ -217,8 +217,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   display: none;
 }
 .small-clock #smallclock { display: block; }
-.night #smallclock { color: rgba(245, 245, 247, 0.8); }
-.night .round.focus .tip { color: #F5F5F7; }
+.night #smallclock { color: rgba(246, 240, 230, 0.8); }
+.night .round.focus .tip { color: #F6F0E6; }
 
 /* MARK: - Picks: the card with focus is wide, the others narrow (posters); it grows 5%, rises and its edge lights up. */
 
@@ -245,7 +245,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   height: 100%;
   border-radius: 18px;
   overflow: hidden;
-  background-color: #DADADF;
+  background-color: #DDD2C1;
   background-size: cover;
   background-position: center;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.14);
@@ -297,7 +297,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   font-size: 31px;
   font-weight: 600;
   letter-spacing: 0.012em;
-  color: #1D1D1F;
+  color: #2B241D;
   -webkit-transition: color 2s;
   transition: color 2s;
 }
@@ -311,16 +311,16 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   white-space: nowrap;
   font-size: 25px;
   font-weight: 500;
-  color: #6E6E73;
+  color: #766A5C;
   opacity: 0;
   -webkit-transition: opacity 0.3s;
   transition: opacity 0.3s;
 }
 .card.wide .meta { opacity: 1; }
 .card.edge .name, .card.edge .meta { visibility: hidden; }
-.night .card .img { background-color: #2C2C2E; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.32); }
-.night .card .name { color: #F5F5F7; }
-.night .card .meta { color: rgba(245, 245, 247, 0.62); }
+.night .card .img { background-color: #3A3128; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.32); }
+.night .card .name { color: #F6F0E6; }
+.night .card .meta { color: rgba(246, 240, 230, 0.62); }
 
 /* Without a TMDB key (or picks yet): the date and the time instead of the cards. */
 #clock {
@@ -331,16 +331,16 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   font-weight: 200;
   letter-spacing: -0.01em;
   line-height: 1;
-  color: #1D1D1F;
+  color: #2B241D;
   display: none;
 }
-#clock .date { display: block; font-size: 40px; font-weight: 500; letter-spacing: 0; margin-top: 18px; color: #6E6E73; }
+#clock .date { display: block; font-size: 40px; font-weight: 500; letter-spacing: 0; margin-top: 18px; color: #766A5C; }
 .no-picks #clock { display: block; }
 .no-key #title, .no-key #tabs { visibility: hidden; }
 /* TVmaze's picks (no TMDB key) are shows only: "Shows" alone, as the list's name. */
 .shows-only .tab:nth-child(1), .shows-only .tab:nth-child(2) { display: none; }
-.night #clock { color: #F5F5F7; }
-.night #clock .date { color: rgba(245, 245, 247, 0.62); }
+.night #clock { color: #F6F0E6; }
+.night #clock .date { color: rgba(246, 240, 230, 0.62); }
 
 /* MARK: - Shelf: the glass bar with the apps, each in its brand color; focused, a tile grows 20% and rises. */
 
@@ -354,8 +354,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12), inset 0 1.5px 0 rgba(255, 255, 255, 0.95), inset 0 0 0 1px rgba(255, 255, 255, 0.55);
 }
 .night #platter {
-  background: -webkit-linear-gradient(top, rgba(34, 34, 38, 0.72), rgba(17, 17, 19, 0.6));
-  background: linear-gradient(rgba(34, 34, 38, 0.72), rgba(17, 17, 19, 0.6));
+  background: -webkit-linear-gradient(top, rgba(50, 42, 34, 0.72), rgba(28, 23, 18, 0.6));
+  background: linear-gradient(rgba(50, 42, 34, 0.72), rgba(28, 23, 18, 0.6));
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.32), inset 0 1.5px 0 rgba(255, 255, 255, 0.14), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
 }
 
@@ -420,7 +420,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 /* MARK: - Drawer: inputs and shortcuts, weather, prices */
 
-.row-title { position: absolute; top: 494px; font-size: 25px; font-weight: 600; color: #6E6E73; white-space: nowrap; }
+.row-title { position: absolute; top: 494px; font-size: 25px; font-weight: 600; color: #766A5C; white-space: nowrap; }
 .night .row-title { color: rgba(255, 255, 255, 0.7); }
 
 .glass {
@@ -429,8 +429,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1), inset 0 1.5px 0 rgba(255, 255, 255, 0.95), inset 0 0 0 1px rgba(255, 255, 255, 0.5);
 }
 .night .glass {
-  background: -webkit-linear-gradient(top, rgba(38, 38, 42, 0.78), rgba(17, 17, 19, 0.64));
-  background: linear-gradient(rgba(38, 38, 42, 0.78), rgba(17, 17, 19, 0.64));
+  background: -webkit-linear-gradient(top, rgba(54, 46, 37, 0.78), rgba(28, 23, 18, 0.64));
+  background: linear-gradient(rgba(54, 46, 37, 0.78), rgba(28, 23, 18, 0.64));
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3), inset 0 1.5px 0 rgba(255, 255, 255, 0.12), inset 0 0 0 1px rgba(255, 255, 255, 0.07);
 }
 
@@ -440,22 +440,22 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   height: 126px;
   border-radius: 20px;
   text-align: center;
-  color: #1D1D1F;
+  color: #2B241D;
   -webkit-transition: -webkit-transform 0.19s cubic-bezier(0.2, 0.9, 0.3, 1.2), box-shadow 0.19s, background-color 0.14s;
   transition: transform 0.19s cubic-bezier(0.2, 0.9, 0.3, 1.2), box-shadow 0.19s, background-color 0.14s;
 }
 .key .sym { position: absolute; left: 50%; top: 33px; width: 34px; height: 34px; margin-left: -17px; }
 .key .label { position: absolute; left: 8px; right: 8px; top: 82px; font-size: 23px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.key.off { color: #8E8E93; }
-.key.focus { background: #F5F5F7; color: #1C1C1E; -webkit-transform: scale(1.07); transform: scale(1.07); box-shadow: 0 16px 34px rgba(0, 0, 0, 0.42); z-index: 2; }
+.key.off { color: #948777; }
+.key.focus { background: #F6F0E6; color: #2A231C; -webkit-transform: scale(1.07); transform: scale(1.07); box-shadow: 0 16px 34px rgba(0, 0, 0, 0.42); z-index: 2; }
 .night .key { color: rgba(255, 255, 255, 0.95); }
 .night .key.off { color: rgba(255, 255, 255, 0.42); }
-.night .key.focus { color: #1C1C1E; }
+.night .key.focus { color: #2A231C; }
 
-.panel { position: absolute; top: 708px; height: 300px; border-radius: 30px; overflow: hidden; color: #1D1D1F; }
-.night .panel { color: #F5F5F7; }
-.panel .head { position: absolute; left: 34px; top: 30px; font-size: 25px; font-weight: 600; color: #6E6E73; white-space: nowrap; }
-.panel .side { position: absolute; right: 34px; top: 33px; font-size: 21px; font-weight: 500; color: #8E8E93; white-space: nowrap; }
+.panel { position: absolute; top: 708px; height: 300px; border-radius: 30px; overflow: hidden; color: #2B241D; }
+.night .panel { color: #F6F0E6; }
+.panel .head { position: absolute; left: 34px; top: 30px; font-size: 25px; font-weight: 600; color: #766A5C; white-space: nowrap; }
+.panel .side { position: absolute; right: 34px; top: 33px; font-size: 21px; font-weight: 500; color: #948777; white-space: nowrap; }
 .night .panel .head { color: rgba(255, 255, 255, 0.7); }
 .night .panel .side { color: rgba(255, 255, 255, 0.6); }
 
@@ -464,8 +464,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 #weather .now .temp { font-size: 100px; font-weight: 300; line-height: 100px; -webkit-font-feature-settings: 'tnum'; font-feature-settings: 'tnum'; }
 #weather .cond { position: absolute; left: 34px; top: 192px; font-size: 29px; font-weight: 500; white-space: nowrap; }
 /* The line under the condition appears only when it says something; without it the card is main's, exactly. */
-#weather .extra { position: absolute; left: 34px; top: 218px; font-size: 21px; font-weight: 500; color: #6E6E73; white-space: nowrap; max-width: 352px; overflow: hidden; text-overflow: ellipsis; }
-#weather .range { position: absolute; left: 34px; top: 236px; font-size: 23px; font-weight: 500; color: #6E6E73; white-space: nowrap; -webkit-font-feature-settings: 'tnum'; font-feature-settings: 'tnum'; }
+#weather .extra { position: absolute; left: 34px; top: 218px; font-size: 21px; font-weight: 500; color: #766A5C; white-space: nowrap; max-width: 352px; overflow: hidden; text-overflow: ellipsis; }
+#weather .range { position: absolute; left: 34px; top: 236px; font-size: 23px; font-weight: 500; color: #766A5C; white-space: nowrap; -webkit-font-feature-settings: 'tnum'; font-feature-settings: 'tnum'; }
 #weather .split { position: absolute; left: 391px; top: 34px; bottom: 34px; width: 2px; background: rgba(0, 0, 0, 0.1); }
 /* With the line: both columns move down together and keep one baseline, and the divider runs to the end of the last row. */
 #weather.with-extra .cond { top: 186px; font-size: 27px; }
@@ -474,18 +474,18 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 #weather.with-extra .split { bottom: 12px; }
 #weather .hours { position: absolute; left: 422px; right: 30px; top: 74px; height: 140px; }
 #weather .hour { position: absolute; top: 0; text-align: center; -webkit-font-feature-settings: 'tnum'; font-feature-settings: 'tnum'; }
-#weather .hour .t { font-size: 22px; font-weight: 500; color: #6E6E73; }
+#weather .hour .t { font-size: 22px; font-weight: 500; color: #766A5C; }
 #weather .hour .sym { display: block; width: 30px; height: 30px; margin: 22px auto 18px; }
 #weather .hour .d { font-size: 26px; font-weight: 500; }
-#weather .hour .low { margin-left: 6px; font-size: 22px; color: #6E6E73; }
-#weather .sun { position: absolute; left: 422px; top: 236px; font-size: 23px; font-weight: 500; color: #6E6E73; white-space: nowrap; }
+#weather .hour .low { margin-left: 6px; font-size: 22px; color: #766A5C; }
+#weather .sun { position: absolute; left: 422px; top: 236px; font-size: 23px; font-weight: 500; color: #766A5C; white-space: nowrap; }
 #weather .sun .sym { width: 22px; height: 22px; vertical-align: -3px; margin-right: 10px; }
 #weather .sun span { margin-right: 36px; }
 .night #weather .range, .night #weather .extra, .night #weather .hour .t, .night #weather .hour .low, .night #weather .sun { color: rgba(255, 255, 255, 0.68); }
 .night #weather .split { background: rgba(255, 255, 255, 0.14); }
 
 #prices .coin { position: absolute; left: 34px; right: 34px; height: 40px; font-size: 29px; font-weight: 500; white-space: nowrap; }
-#prices .coin svg { position: absolute; left: 2px; top: 6px; width: 26px; height: 26px; fill: #6E6E73; }
+#prices .coin svg { position: absolute; left: 2px; top: 6px; width: 26px; height: 26px; fill: #766A5C; }
 #prices .coin .n { position: absolute; left: 50px; top: 0; }
 #prices .coin .p { position: absolute; right: 128px; top: 1px; font-size: 26px; -webkit-font-feature-settings: 'tnum'; font-feature-settings: 'tnum'; }
 #prices .coin .c { position: absolute; right: 0; top: 2px; width: 108px; height: 34px; line-height: 34px; border-radius: 17px; text-align: center; font-size: 21px; font-weight: 600; -webkit-font-feature-settings: 'tnum'; font-feature-settings: 'tnum'; }
@@ -540,8 +540,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   border-radius: 40px;
   padding: 30px 30px 26px;
   box-sizing: border-box;
-  background: -webkit-linear-gradient(top, rgba(34, 36, 44, 0.96), rgba(18, 20, 26, 0.97));
-  background: linear-gradient(rgba(34, 36, 44, 0.96), rgba(18, 20, 26, 0.97));
+  background: -webkit-linear-gradient(top, rgba(50, 42, 34, 0.96), rgba(28, 23, 18, 0.97));
+  background: linear-gradient(rgba(50, 42, 34, 0.96), rgba(28, 23, 18, 0.97));
   box-shadow: 0 40px 90px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
 }
 .box .title { font-size: 38px; font-weight: 700; padding: 6px 18px 18px; letter-spacing: -0.01em; }
@@ -575,7 +575,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .box .hint { padding: 14px 18px 0; font-size: 22px; font-weight: 500; color: rgba(255, 255, 255, 0.5); }
 .box .hint.warn { color: #FFC266; }
 .box .hint.steps { white-space: pre-line; line-height: 1.4; }
-.toggle { position: absolute; right: 24px; top: 13px; width: 78px; height: 44px; border-radius: 22px; background: #3A3D45; -webkit-transition: background-color 0.14s; transition: background-color 0.14s; }
+.toggle { position: absolute; right: 24px; top: 13px; width: 78px; height: 44px; border-radius: 22px; background: #4A3F33; -webkit-transition: background-color 0.14s; transition: background-color 0.14s; }
 .toggle::after { content: ''; position: absolute; left: 4px; top: 4px; width: 36px; height: 36px; border-radius: 18px; background: #FFF; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35); -webkit-transition: -webkit-transform 0.14s; transition: transform 0.14s; }
 .toggle.on { background: #3FD69B; }
 .toggle.on::after { -webkit-transform: translateX(34px); transform: translateX(34px); }
@@ -589,14 +589,14 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 /* MARK: - The clock screensaver: a large clock and the weather, drifting slowly for OLED panels */
 
-#ambient { z-index: 4; background: #050506; opacity: 0; visibility: hidden; -webkit-transition: opacity 1.1s, visibility 0s 1.1s; transition: opacity 1.1s, visibility 0s 1.1s; }
+#ambient { z-index: 4; background: #0C0907; opacity: 0; visibility: hidden; -webkit-transition: opacity 1.1s, visibility 0s 1.1s; transition: opacity 1.1s, visibility 0s 1.1s; }
 #ambient.on { opacity: 1; visibility: visible; -webkit-transition-delay: 0s; transition-delay: 0s; }
 #ambient .shift { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; -webkit-transition: -webkit-transform 9s linear; transition: transform 9s linear; }
-#ambient .clock { position: absolute; left: 96px; top: 238px; font-size: 232px; font-weight: 200; line-height: 0.96; letter-spacing: -0.025em; color: #F5F5F7; -webkit-font-feature-settings: 'tnum'; font-feature-settings: 'tnum'; }
-#ambient .date { position: absolute; left: 108px; top: 512px; font-size: 40px; font-weight: 500; color: rgba(245, 245, 247, 0.55); }
-#ambient .side { position: absolute; right: 108px; top: 250px; width: 660px; text-align: right; color: #F5F5F7; }
+#ambient .clock { position: absolute; left: 96px; top: 238px; font-size: 232px; font-weight: 200; line-height: 0.96; letter-spacing: -0.025em; color: #F6F0E6; -webkit-font-feature-settings: 'tnum'; font-feature-settings: 'tnum'; }
+#ambient .date { position: absolute; left: 108px; top: 512px; font-size: 40px; font-weight: 500; color: rgba(246, 240, 230, 0.55); }
+#ambient .side { position: absolute; right: 108px; top: 250px; width: 660px; text-align: right; color: #F6F0E6; }
 #ambient .temp { font-size: 118px; font-weight: 200; line-height: 1; -webkit-font-feature-settings: 'tnum'; font-feature-settings: 'tnum'; }
-#ambient .cond { margin-top: 8px; font-size: 30px; font-weight: 500; color: rgba(245, 245, 247, 0.6); }
+#ambient .cond { margin-top: 8px; font-size: 30px; font-weight: 500; color: rgba(246, 240, 230, 0.6); }
 
 /* MARK: - Screensaver: the picks' photos, slowly moving, and a clock */
 
@@ -637,7 +637,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   font-weight: 500;
   line-height: 1.3;
   color: rgba(255, 255, 255, 0.95);
-  background: rgba(17, 17, 19, 0.86);
+  background: rgba(28, 23, 18, 0.86);
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.14);
   opacity: 0;
   -webkit-transition: opacity 0.2s, -webkit-transform 0.2s;
@@ -730,3 +730,28 @@ body.rtl { font-family: 'Inter', 'Noto Sans Arabic', 'SamsungOne', 'Segoe UI', T
 .rtl #ambient .clock { left: auto; right: 96px; }
 .rtl #ambient .date { left: auto; right: 108px; }
 .rtl #ambient .side { right: auto; left: 108px; text-align: left; }
+
+/* MARK: - Gallery look (custom build): warm paper by day, umber by night, a serif clock centred like a wall label. */
+@font-face { font-family: 'Gallery'; src: url('fonts/cormorant-garamond-latin-400-normal.woff2') format('woff2'); font-weight: 400; }
+@font-face { font-family: 'Gallery'; src: url('fonts/cormorant-garamond-latin-500-normal.woff2') format('woff2'); font-weight: 500; }
+#title { font-family: 'Gallery', 'Inter', serif; font-weight: 500; font-size: 84px; }
+#clock { left: 0; width: 1920px; top: 262px; text-align: center; font-family: 'Gallery', 'Inter', serif; font-weight: 400; font-size: 300px; letter-spacing: 0; }
+#clock .date { font-family: 'Gallery', 'Inter', serif; font-size: 52px; font-weight: 500; margin-top: 4px; }
+#clock .date::before { content: ''; display: block; width: 96px; height: 2px; margin: 0 auto 30px; background: #B08D57; }
+#clock, #clock .date { -webkit-font-feature-settings: 'lnum'; font-feature-settings: 'lnum'; font-variant-numeric: lining-nums; }
+#clock .date { margin-top: 16px; }
+.tile.focus { box-shadow: 0 0 0 4px #C9A66B, 0 18px 40px rgba(0, 0, 0, 0.34); }
+.night .tile.focus { box-shadow: 0 0 0 4px #C9A66B, 0 18px 40px rgba(0, 0, 0, 0.6); }
+
+/* MARK: - Own photo of the day (walls.js), and a light build for a slow TV: nothing animates or blurs, and the
+   see-through full-screen layers behind the home screen aren't drawn. */
+#wall { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background: #14100C center / cover no-repeat; }
+#sky .grad, #sky canvas, #sky .veil { display: none; }
+*, *::before, *::after { -webkit-transition: none !important; transition: none !important; -webkit-animation: none !important; animation: none !important; text-shadow: none !important; }
+.round, .night .round, .tile, .night .tile, #platter, .night #platter, .key, .night .key { box-shadow: none; }
+.tile.focus, .night .tile.focus { box-shadow: 0 0 0 4px #C9A66B; }
+.night.drawer-open #sky .lift { opacity: 0.6; }
+.night #clock .date { color: #F6F0E6; }
+.night #platter { background: #2A231C; }
+.night .round { background: #2A231C; }
+.night .round.focus { background: #FFF; }

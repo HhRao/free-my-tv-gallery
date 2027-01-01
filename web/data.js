@@ -81,11 +81,11 @@ var Prefs = (function () {
     /** The time at the end of the top buttons' row while the picks show (Home Settings > Small clock, off by default). */
     cornerClock: function () { return pick('cornerClock', false) === true; },
     /** Home Settings > Top of the screen: the picks, or the big clock in their place, as on Android (#89). */
-    topClock: function () { return pick('topClock', false) === true; },
+    topClock: function () { return pick('topClock', true) === true; },
     /** Thick focus frame: a white frame around the focused app, on the shelf and in All Apps (#630, off by default). */
     thickFocus: function () { return pick('thickFocus', false) === true; },
     /** What the screensaver shows: 'photos' (the picks' photos, as it always has) or 'clock' (a clock and the weather). */
-    saver: function () { return pick('saver', 'photos') === 'clock' ? 'clock' : 'photos'; },
+    saver: function () { return pick('saver', 'clock') === 'clock' ? 'clock' : 'photos'; },
     /** Dimming over the picture, for a dark room: 'off', 'low', 'medium', 'high' or 'auto' (medium at night). */
     dim: function () { return pick('dim', 'off'); },
     /** The weather card's forecast: 'hours' (the next 6 hours) or 'days' (the next 5 days). */

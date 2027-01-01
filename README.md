@@ -1,7 +1,9 @@
 > **This is a fork** of [Free My TV](https://github.com/simbasjungles/free-my-tv) with a gallery look for LG and Samsung TVs:
 > a big serif clock over one of your own photos a day, in warm dark colours, and no animations, shadows or blending, for slower TVs.
 > To use it: `pip install pillow`, `python3 tools/daily_photos.py <your photo folder>`, then build and install as below.
-> Your photos and `config.properties` stay out of git. Type: [Cormorant Garamond](https://github.com/CatharsisFonts/Cormorant) (SIL OFL 1.1).
+> Want a full-width picture on a Samsung app tile? Put `tile-hotstar.png`, `tile-prime.png` or `tile-youtube.png` (448 x 252) in
+> `web/icons`; without them the tile shows the app's logo or name. JioHotstar no longer shows Tizen's pinwheel.
+> In use on a 2024 QA43LS03D (The Frame). Your photos, tile pictures and `config.properties` stay out of git. Type: [Cormorant Garamond](https://github.com/CatharsisFonts/Cormorant) (SIL OFL 1.1).
 
 <div align="center">
 

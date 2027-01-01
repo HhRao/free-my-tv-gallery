@@ -347,7 +347,12 @@ var TV = (function () {
     if (SAMSUNG_ICONS[a.id] || byName) icon = SAMSUNG_ICONS[a.id] || byName;
     var dial = key === 'netflix' ? 'Netflix' : key === 'youtube' ? 'YouTube' : /^(amazon)?primevideo$/.test(key) ? 'Amazon' : '';
     if (dial) samsungDial[a.id] = dial;
-    return {id: a.id, title: title, icon: icon, color: ''};
+    // JioHotstar's iconPath is Tizen's pinwheel (a 2024 QA43LS03D): its name on a tile of its own instead.
+    var hotstar = /hotstar/.test(key);
+    if (hotstar) { icon = ''; title = 'JioHotstar'; }
+    // Your own picture for the whole tile (web/icons/tile-*.png, out of git); without the file, the face below it.
+    var art = hotstar ? 'hotstar' : key === 'primevideo' ? 'prime' : key === 'youtube' ? 'youtube' : '';
+    return {id: a.id, title: title, icon: icon, color: hotstar ? '#1F3A8A' : '', art: art ? 'icons/tile-' + art + '.png' : ''};
   }
 
   /**

@@ -21,3 +21,4 @@ tools/.i18n-cache.json
 # The photo of the day: your own photos (tools/daily_photos.py)
 web/icons/daily-*.jpg
 web/daily.js
+web/icons/tile-*.png

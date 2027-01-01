@@ -363,6 +363,17 @@
     paint(box, top, bottom);
     var word = el('div', 'word', box, I18N.name(app.title));
     if (wordSize) word.style.fontSize = wordSize + 'px';
+    if (app.art) {
+      var art = el('img', 'art', box);
+      word.style.visibility = 'hidden';
+      art.onerror = function () {
+        box.removeChild(art);
+        box.removeChild(word);
+        face({id: app.id, title: app.title, icon: app.icon, color: app.color, logo: app.logo}, box, wordSize);
+      };
+      art.src = app.art;
+      return;
+    }
     if (app.icon) {
       var img = el('img', '', box), url = app.icon;
       var show = function () {
